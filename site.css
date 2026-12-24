@@ -9,7 +9,7 @@
 }
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
+html{scroll-behavior:smooth;scroll-padding-top:80px;overflow-x:clip}
 body{margin:0;background:#0c0629;color:#fff;font:17px/1.6 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
 img,video{max-width:100%;display:block}
 a{color:inherit}
@@ -85,7 +85,7 @@ section{position:relative;padding:120px 0}
 @media(max-width:600px){.chipf{font-size:11px;padding:7px 10px}.chipf.c{font-size:16px}}
 
 /* marquee */
-.marq{border-block:1px solid rgba(255,255,255,.08);background:var(--volt);color:var(--ink);overflow:hidden;padding:16px 0;transform:rotate(-1.5deg);margin:0 -10px}
+.marq{border-block:1px solid rgba(255,255,255,.08);background:var(--volt);color:var(--ink);overflow:hidden;padding:16px 0;transform:rotate(-1.5deg) scaleX(1.02)}
 .marq div{display:flex;gap:46px;width:max-content;animation:marq 28s linear infinite;font:900 italic 30px/1 var(--head);text-transform:uppercase}
 .marq span::after{content:"✕";margin-left:46px;color:var(--red)}
 @keyframes marq{to{transform:translateX(-50%)}}
