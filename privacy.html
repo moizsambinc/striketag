@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy policy | StrikeTag AR</title>
+<meta name="claude:search" content="Privacy policy for the StrikeTag AR Android game by SAMB Inc.: what camera, location, microphone and match data are used for, where they go, and how to delete data. Dark purple page matching the game site.">
+<meta name="description" content="Privacy policy for the StrikeTag AR Android app by SAMB Inc. No accounts, no ads, no analytics.">
+<meta name="theme-color" content="#1D0F5C">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,800;1,900&family=Barlow:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="legal">
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="icon.svg" width="34" height="34" alt=""><span class="word">Strike<b>Tag</b> AR</span></a>
+  <a class="btn volt sm navcta" href="index.html#testers">Be a tester</a>
+</div></header>
+<main>
+<h1>Privacy policy</h1>
+<p>SAMB Inc. · Effective 22 December 2026 · App package com.sambinc.striketag</p>
+<p><b style="color:#fff">SAMB Inc. does not collect, store or sell personal data through StrikeTag AR.</b> The app has no accounts, no ads and no analytics, and the camera picture never leaves your phone.</p>
+
+<h2>What the app uses and why</h2>
+<div class="scroll"><table>
+<tr><th>Permission or data</th><th>What it is used for</th><th>Where it goes</th></tr>
+<tr><td>Camera</td><td>Aiming, finding players with the on device AI person detector, reading match QR codes</td><td>Stays on your phone. Pictures are not uploaded or saved unless you record a clip</td></tr>
+<tr><td>Player name, team, shirt colours from your body scan</td><td>Telling players apart in a match</td><td>Sent only to the other phones in your match, end to end encrypted</td></tr>
+<tr><td>Hits, scores and match events</td><td>Running the game</td><td>Sent only to the other phones in your match, end to end encrypted</td></tr>
+<tr><td>Precise location and compass heading</td><td>Only when the host turns GPS on: team radar, grenade throws and checking that a target is in front of you</td><td>Sent only to the other phones in your match, end to end encrypted. Never used in the background</td></tr>
+<tr><td>Microphone</td><td>Only if you choose to record a clip with your voice</td><td>Stays in the recording on your phone until you save or share it</td></tr>
+<tr><td>Name, settings, best solo wave</td><td>Remembering your choices</td><td>Saved on your phone only</td></tr>
+</table></div>
+<p>The AI person detector is built into the app and runs offline. No camera image, face or body data is sent to SAMB Inc. or anyone else.</p>
+
+<h2>Sharing and security</h2>
+<p>Match data is encrypted end to end with AES-256-GCM, using a key made from the 12 character match code, and every message is signed. Only phones that have the code can read it. It travels through public relay servers run by HiveMQ, EMQX and the Eclipse Foundation (Mosquitto). These servers see only encrypted data and normal connection details, such as your IP address. SAMB Inc. does not run these servers and cannot read match data. Nothing is stored after the match ends.</p>
+<p>We do not sell, rent or share personal data with advertisers or data brokers.</p>
+
+<h2>This website</h2>
+<p>If you sign up as a tester or send feedback on this site, the details you type (such as your name, Google account email and phone model) are sent by email to SAMB Inc. through FormSubmit, a form delivery service. We use them only to add you to the test, reply to you and improve the game, and delete them on request. This site uses no cookies, ads or analytics of its own. Fonts load from Google Fonts.</p>
+
+<h2>Children</h2>
+<p>StrikeTag AR is not made for children under 13 and we do not knowingly collect data from them.</p>
+
+<h2>Your choices</h2>
+<ul>
+<li>Deny the camera, location or microphone permission at any time in Android Settings &gt; Apps &gt; StrikeTag AR &gt; Permissions. The game asks again when a feature needs it.</li>
+<li>Leave GPS off: it is off by default.</li>
+</ul>
+
+<h2 id="delete">Delete your data</h2>
+<p>The app has no account and SAMB Inc. holds no app data about you. To delete everything the app saved, uninstall it or clear its storage in Android Settings &gt; Apps &gt; StrikeTag AR &gt; Storage.</p>
+<p>To remove a tester signup or feedback you sent through this site, message SAMB Inc. using a contact below and we delete it.</p>
+
+<h2>Changes and contact</h2>
+<p>If this policy changes, the new version will be posted here and in the app, with a new date at the top.</p>
+<p id="pcontact">Questions about privacy: contact SAMB Inc. through the developer email on the StrikeTag AR Google Play page, on Instagram <a href="https://instagram.com/samb_inc">@samb_inc</a>, or on <a href="https://www.linkedin.com/in/sambinc/">LinkedIn</a>.</p>
+</main>
+<footer><div class="wrap"><span>© 2026 SAMB Inc. StrikeTag AR.</span><nav><a href="index.html">Home</a><a href="index.html#feedback">Feedback</a></nav></div></footer>
+<script src="config.js"></script>
+<script>{const e=(window.ST_CONFIG||{}).contactEmail;if(e){const a=document.createElement('a');a.href='mailto:'+e;a.textContent=e;const p=document.getElementById('pcontact');p.append(' Email: ',a,'.');}}</script>
+</body>
+</html>

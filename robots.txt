@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://moizsambinc.github.io/striketag/sitemap.xml
