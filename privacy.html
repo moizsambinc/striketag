@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Privacy policy | StrikeTag AR</title>
-<meta name="claude:search" content="Privacy policy for the StrikeTag AR Android game by SAMB Inc.: what camera, location, microphone and match data are used for, where they go, and how to delete data. Dark purple page matching the game site.">
+<meta name="claude:search" content="Privacy policy for the StrikeTag AR Android game by SAMB Inc.: what camera, face scan, location, microphone and match data are used for, where they go, and how to delete data. Dark purple page matching the game site.">
 <meta name="description" content="Privacy policy for the StrikeTag AR Android app by SAMB Inc. No accounts, no analytics.">
 <meta name="theme-color" content="#1D0F5C">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -20,23 +20,36 @@
 </div></header>
 <main>
 <h1>Privacy policy</h1>
-<p>SAMB Inc. · Effective 22 December 2026 · App package com.sambinc.striketag</p>
-<p><b style="color:#fff">SAMB Inc. does not collect, store or sell personal data through StrikeTag AR.</b> The app has no accounts and no analytics, and the camera picture never leaves your phone.</p>
+<p>SAMB Inc. · Effective 25 December 2026 · App package com.sambinc.striketag</p>
+<p><b style="color:#fff">SAMB Inc. does not collect, store or sell personal data through StrikeTag AR.</b> The app has no accounts, no ads and no analytics, and the camera picture never leaves your phone.</p>
 
 <h2>What the app uses and why</h2>
 <div class="scroll"><table>
 <tr><th>Permission or data</th><th>What it is used for</th><th>Where it goes</th></tr>
 <tr><td>Camera</td><td>Aiming, finding players with the on device AI person detector, reading match QR codes</td><td>Stays on your phone. Pictures are not uploaded or saved unless you record a clip</td></tr>
-<tr><td>Player name, team, shirt colours from your body scan</td><td>Telling players apart in a match</td><td>Sent only to the other phones in your match, end to end encrypted</td></tr>
+<tr><td>Player name, team, clothes and hair colours from your body scan</td><td>Telling players apart in a match</td><td>Sent only to the other phones in your match, end to end encrypted</td></tr>
+<tr><td>Face print (optional): a list of numbers made from your face. It may count as biometric data where you live</td><td>Only if you agree in the app: lets your friends' phones know it is you they tagged, for example when only your face shows</td><td>Saved on your own phone. In a match, sent only to the other phones in that match, end to end encrypted, and deleted there when the match ends</td></tr>
 <tr><td>Hits, scores and match events</td><td>Running the game</td><td>Sent only to the other phones in your match, end to end encrypted</td></tr>
 <tr><td>Precise location and compass heading</td><td>Only when the host turns GPS on: team radar, grenade throws and checking that a target is in front of you</td><td>Sent only to the other phones in your match, end to end encrypted. Never used in the background</td></tr>
 <tr><td>Microphone</td><td>Only if you choose to record a clip with your voice</td><td>Stays in the recording on your phone until you save or share it</td></tr>
-<tr><td>Name, settings, best solo wave</td><td>Remembering your choices</td><td>Saved on your phone only</td></tr>
+<tr><td>Name, settings, best solo wave, last body scan</td><td>Remembering your choices</td><td>Saved on your phone only</td></tr>
 </table></div>
-<p>The AI person detector is built into the app and runs offline. No camera image, face or body data is sent to SAMB Inc. or anyone else.</p>
+<p>The AI is built into the app and runs offline. No camera image is sent to anyone. SAMB Inc. never receives your face print or your body scan.</p>
+
+<h2>Face scan</h2>
+<p>The face scan is optional and off until you agree to it. You can play without it.</p>
+<ul>
+<li><b>What is made:</b> a face print, a list of numbers worked out on your phone. No photo is kept.</li>
+<li><b>Why:</b> only to recognise players during a match. It is not used for ads, for tracking or for anything else, and it is never sold.</li>
+<li><b>Who gets it:</b> the phones in the match you join, end to end encrypted. They keep it in memory only and delete it when the match ends or when they leave it. SAMB Inc. never receives it.</li>
+<li><b>How long:</b> your own copy stays on your phone until you delete it. After 90 days without use, the app deletes it the next time it opens.</li>
+<li><b>Delete it:</b> tap Delete my face scan in Settings or on the scan screen, at any time.</li>
+<li><b>Under 18:</b> a parent or guardian must read this and agree first.</li>
+<li><b>People who are not playing:</b> while a match runs, faces in the camera picture are compared in memory with the face prints of the players in that match, then thrown away at once. They are never saved or sent.</li>
+</ul>
 
 <h2>Sharing and security</h2>
-<p>Match data is encrypted end to end with AES-256-GCM, using a key made from the 12 character match code, and every message is signed. Only phones that have the code can read it. It travels through public relay servers run by HiveMQ, EMQX and the Eclipse Foundation (Mosquitto). These servers see only encrypted data and normal connection details, such as your IP address. SAMB Inc. does not run these servers and cannot read match data. Nothing is stored after the match ends.</p>
+<p>Match data is encrypted end to end with AES-256-GCM, using a key made from the 12 character match code, and every message is signed. Only phones that have the code can read it. It travels through public relay servers run by HiveMQ, EMQX and the Eclipse Foundation (Mosquitto). These servers see only encrypted data and normal connection details, such as your IP address. SAMB Inc. does not run these servers and cannot read match data. Match data is not stored after the match ends.</p>
 <p>We do not sell, rent or share personal data with advertisers or data brokers.</p>
 
 <h2>This website</h2>
@@ -48,11 +61,12 @@
 <h2>Your choices</h2>
 <ul>
 <li>Deny the camera, location or microphone permission at any time in Android Settings &gt; Apps &gt; StrikeTag AR &gt; Permissions. The game asks again when a feature needs it.</li>
+<li>Skip the face scan, or delete it later in Settings.</li>
 <li>Leave GPS off: it is off by default.</li>
 </ul>
 
 <h2 id="delete">Delete your data</h2>
-<p>The app has no account and SAMB Inc. holds no app data about you. To delete everything the app saved, uninstall it or clear its storage in Android Settings &gt; Apps &gt; StrikeTag AR &gt; Storage.</p>
+<p>The app has no account and SAMB Inc. holds no app data about you. To delete only your face scan, tap Delete my face scan in Settings or on the scan screen. To delete everything the app saved, uninstall it or clear its storage in Android Settings &gt; Apps &gt; StrikeTag AR &gt; Storage.</p>
 <p>To remove a tester signup or feedback you sent through this site, message SAMB Inc. using a contact below and we delete it.</p>
 
 <h2>Changes and contact</h2>
